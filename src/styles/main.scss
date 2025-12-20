@@ -1,17 +1,16 @@
-@import 'font';
-@import 'var';
+@use './_font.scss';
+@use './_var.scss';
 
 
-
-body{
-    font-family: $font;
+body {
+    font-family:var.$font;
 }
 
 a{
-    color: $dark;
-    transition: $tr;
+    color: var.$dark;
+    transition: var.$tr;
 }
 
 a:hover{
-    color: $accent;
+    color: var.$accent;
 }
