@@ -11,29 +11,80 @@ a {
     text-decoration: none;
 }
 
+.background-purple{
+    content:'';
+    display: block;
+    width: 100%;
+    height: 27px;
+    position:  absolute;
+    background-color: var.$accent;
+    top: 0;
+    z-index:-1;
+    }
+
+
 .header {
     display: flex;
     align-items: stretch;
     justify-content: space-between;
     height:71px;
     position:relative;
+ 
 
-    &::after{
+    &::before{
         content:'';
         display: block;
         width: 100%;
         height: 24px;
-        background-image: url(../images/header-bottom.svg);
+        background-image: url(../images/left.svg);
         background-repeat:no-repeat;
         background-size: contain;
         position:  absolute;
         bottom: -24px;
     }
 
+    &::after{
+       content:'';
+       display: block;
+       width: 100%;
+       height: 24px;
+       background-image: url(../images/right.svg);
+       background-repeat:no-repeat;
+       background-size: contain;
+       position:  absolute;
+       bottom: -24px;
+       background-position: right 0vw top;
+    }  
+
     &__logo{
        background-color: var.$accent;
        padding: 17px 45px 0 45px; /*расстояние от вверха*/
        border-radius:10px 0 0 0; /*Четыре угла первый угол сругление*/
+       &::before{
+           content:'';
+           display:block;
+           width:68px;
+           height:71px;
+           background-repeat:no-repeat;
+           background-size: contain;
+           background-image: url(../images/header-right.svg);
+           position: absolute;
+           top:0;
+           left:490px;
+       }
+
+        &::after{
+           content:'';
+           display:block;
+           width:68px;
+           height:71px;
+           background-repeat:no-repeat;
+           background-size: contain;
+           background-image: url(../images/header-left.svg);
+           position: absolute;
+           top:0;
+           right:302px;
+       }
     }
 
     &__link{
