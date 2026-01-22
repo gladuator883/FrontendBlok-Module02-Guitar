@@ -5,6 +5,7 @@
 body {
     font-family:var.$font;
     font-weight:400;
+    background-color: #1f2023;
 }
 
 a {
@@ -95,4 +96,20 @@ a {
        border-radius:0 10px 0 0;
     }
 
+}
+
+.container{
+    width: 100%;
+    max-width: 1830px;
+    margin: 0 auto;
+    padding-left:15px;
+    padding-right:15px;
+}
+
+.banner{
+    display:flex;
+    background-image: url(../images/bg-banner.jpg);
+    background-repeat: no-repeat;
+    background-size:cover;
+    border-radius:50px;
 }
